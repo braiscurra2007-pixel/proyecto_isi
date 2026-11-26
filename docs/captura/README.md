@@ -10,5 +10,6 @@ Esta carpeta reúne las actas generadas durante la captura y aclaración de requ
 | [acta-captura-requisitos-ur-01.md](acta-captura-requisitos-ur-01.md) | Acta de captura de requisitos de UR-01 |
 | [acta-captura-requisitos-ur-05.md](acta-captura-requisitos-ur-05.md) | Acta de captura de requisitos de UR-05 |
 | [acta-acuerdos-tecnicos-operativos.md](acta-acuerdos-tecnicos-operativos.md) | Acta de acuerdos técnicos y operativos de la primera versión |
+| [acta-acuerdos-informacion-dominio.md](acta-acuerdos-informacion-dominio.md) | Acta de acuerdos sobre la información del dominio |
 
 Cada acta nueva de captura o aclaración debe añadirse a esta carpeta y listarse en la tabla anterior.
